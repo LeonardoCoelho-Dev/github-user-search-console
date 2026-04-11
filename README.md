@@ -58,7 +58,6 @@ Este projeto foi desenvolvido com o objetivo de praticar:
 Durante o desenvolvimento deste projeto, foram aprendidos conceitos importantes como:
 
 - Separação de responsabilidades entre classes
-- Uso de record no Java
 - Boas práticas básicas de organização de código
 - Fluxo completo de um projeto até o GitHub
 
